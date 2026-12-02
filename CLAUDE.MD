@@ -69,3 +69,7 @@ src/
 - Always execute `npm run format` immediately after generating or rewriting files to align styling.
 - Execute `npm run lint` and `npm run type-check` before declaring a coding task finished.
 - Co-locate unit test files (`*.test.tsx`) in the exact folder of the element they target.
+
+## Git Commits
+
+- Never add `Co-Authored-By` trailers or AI attribution lines to commit messages or PR descriptions.
